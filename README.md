@@ -2,7 +2,9 @@
 
 **Bridging Public Sentiment and Labor Market Demand Through NLP and Hiring Data Analysis**
 
-*APANPS5205: Applied Machine Learning II — Columbia University, April 2026*
+*APANPS5205: Applied Machine Learning II : Columbia University, April 2026*
+
+****Live dashboard:** https://your-app-name.streamlit.app****
 
 ---
 
