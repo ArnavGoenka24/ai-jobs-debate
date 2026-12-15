@@ -4,7 +4,7 @@
 
 *APANPS5205: Applied Machine Learning II : Columbia University, April 2026*
 
-Live dashboard:** https://ai-jobs-debate.streamlit.app/
+Live dashboard: https://ai-jobs-debate.streamlit.app/
 
 ---
 
